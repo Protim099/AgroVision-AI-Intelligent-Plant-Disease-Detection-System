@@ -1,0 +1,11 @@
+tensorflow>=2.16
+scikit-learn
+matplotlib
+flask
+flask-cors
+flask-sqlalchemy
+flask-jwt-extended
+python-dotenv
+pymysql
+cryptography
+pytest

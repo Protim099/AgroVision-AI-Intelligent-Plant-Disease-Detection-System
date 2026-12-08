@@ -1,0 +1,162 @@
+[
+ {
+  "id": 1,
+  "plant_name": "Apple",
+  "disease_name": "Scab",
+  "symptoms": "Olive-brown spots on leaves and fruit",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 2,
+  "plant_name": "Apple",
+  "disease_name": "Black rot",
+  "symptoms": "Leaf spots with rings, rotting fruit",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 3,
+  "plant_name": "Apple",
+  "disease_name": "Cedar apple rust",
+  "symptoms": "Orange-yellow leaf spots",
+  "cause": "Fungus, alternates with juniper",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 4,
+  "plant_name": "Tomato",
+  "disease_name": "Bacterial spot",
+  "symptoms": "Small dark water-soaked spots",
+  "cause": "Bacteria",
+  "management": "Use clean seed, avoid working with wet plants, remove debris, rotate crops."
+ },
+ {
+  "id": 5,
+  "plant_name": "Tomato",
+  "disease_name": "Early blight",
+  "symptoms": "Brown spots with concentric rings",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 6,
+  "plant_name": "Tomato",
+  "disease_name": "Late blight",
+  "symptoms": "Large water-soaked patches, white growth underneath",
+  "cause": "Water mould",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 7,
+  "plant_name": "Tomato",
+  "disease_name": "Leaf mold",
+  "symptoms": "Yellow patches above, olive mould below",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 8,
+  "plant_name": "Tomato",
+  "disease_name": "Septoria leaf spot",
+  "symptoms": "Many small spots with grey centres",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 9,
+  "plant_name": "Tomato",
+  "disease_name": "Spider mites",
+  "symptoms": "Fine yellow speckles and webbing",
+  "cause": "Mite pest",
+  "management": "Check leaf undersides, rinse off mites, protect natural predators, ask about suitable miticides."
+ },
+ {
+  "id": 10,
+  "plant_name": "Tomato",
+  "disease_name": "Target spot",
+  "symptoms": "Brown spots with target-like rings",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 11,
+  "plant_name": "Tomato",
+  "disease_name": "Yellow leaf curl virus",
+  "symptoms": "Curled yellow leaves, stunting",
+  "cause": "Virus spread by whiteflies",
+  "management": "Remove infected plants, control the spreading insects, clean hands and tools, use resistant varieties."
+ },
+ {
+  "id": 12,
+  "plant_name": "Tomato",
+  "disease_name": "Mosaic virus",
+  "symptoms": "Mottled light and dark green leaves",
+  "cause": "Virus spread by contact",
+  "management": "Remove infected plants, control the spreading insects, clean hands and tools, use resistant varieties."
+ },
+ {
+  "id": 13,
+  "plant_name": "Potato",
+  "disease_name": "Early blight",
+  "symptoms": "Dark spots with rings on older leaves",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 14,
+  "plant_name": "Potato",
+  "disease_name": "Late blight",
+  "symptoms": "Dark water-soaked patches",
+  "cause": "Water mould",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 15,
+  "plant_name": "Corn",
+  "disease_name": "Cercospora leaf spot",
+  "symptoms": "Long rectangular grey-tan lesions",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 16,
+  "plant_name": "Corn",
+  "disease_name": "Common rust",
+  "symptoms": "Reddish-brown powdery pustules",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 17,
+  "plant_name": "Corn",
+  "disease_name": "Northern leaf blight",
+  "symptoms": "Long cigar-shaped grey-green lesions",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 18,
+  "plant_name": "Grape",
+  "disease_name": "Black rot",
+  "symptoms": "Brown leaf spots, shrivelled black berries",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 19,
+  "plant_name": "Grape",
+  "disease_name": "Esca",
+  "symptoms": "Tiger-stripe leaf pattern, wood decay",
+  "cause": "Fungal complex",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ },
+ {
+  "id": 20,
+  "plant_name": "Grape",
+  "disease_name": "Leaf blight",
+  "symptoms": "Irregular dark brown leaf spots",
+  "cause": "Fungus",
+  "management": "Remove affected material, improve airflow, keep leaves dry, and ask a local agriculture officer about approved treatment."
+ }
+]
