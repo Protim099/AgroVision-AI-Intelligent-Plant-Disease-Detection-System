@@ -1,0 +1,6 @@
+.env
+node_modules/
+backend/uploads/
+models/
+__pycache__/
+.venv/
